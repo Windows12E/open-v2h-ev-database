@@ -1,0 +1,1492 @@
+{
+  "site": "https://v2hdb.com",
+  "updatedDate": "2026-12-14",
+  "vehicleCount": 27,
+  "chargerCount": 11,
+  "vehicles": [
+    {
+      "slug": "ford-f150-lightning",
+      "code": "V2H-FRD-F150",
+      "name": "Ford F-150 Lightning",
+      "maker": "Ford",
+      "modelYears": "2022\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 131,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "pilot",
+      "v2lStatus": "native",
+      "maxV2hKw": 9.6,
+      "maxV2lKw": 9.6,
+      "architecture": "DC-CCS",
+      "protocol": "Proprietary Ford Intelligent Backup Power (CCS DC)",
+      "compatibleChargers": [
+        "ford-charge-station-pro-his"
+      ],
+      "warrantyLimit": "Covered under 8 yr / 100k mi EV component warranty when used with approved Ford/Sunrun HIS; manual Pro Power Onboard also rated up to 9.6 kW.",
+      "gatewayRequired": "Sunrun Home Integration System (Dark Start battery + Inverter + MID)",
+      "estHardwareCostUsd": "$5,205 ($3,895 HIS + $1,310 FCSP)",
+      "estInstalledCostUsd": "$8,900\u2013$12,000+ installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.ford.com/trucks/f150/f150-lightning/features/intelligent-backup-power/",
+      "summary": "The North American V2H pioneer: delivers up to 9.6 kW whole-home backup (or 7.2\u20139.6 kW via bed Pro Power Onboard 240V outlet into a manual generator interlock for far less cost).",
+      "caveat": "Automatic seamless V2H requires Ford Charge Station Pro + Sunrun Home Integration System; Standard Range (98 kWh) trucks do not include the 80A FCSP in the box.",
+      "sources": [
+        {
+          "label": "Ford Intelligent Backup Power",
+          "url": "https://www.ford.com/trucks/f150/f150-lightning/features/intelligent-backup-power/"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/ford-f150-lightning/"
+    },
+    {
+      "slug": "tesla-cybertruck",
+      "code": "V2H-TSL-CT",
+      "name": "Tesla Cybertruck",
+      "maker": "Tesla",
+      "modelYears": "2024\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 123,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "none",
+      "v2lStatus": "native",
+      "maxV2hKw": 11.5,
+      "maxV2lKw": 9.6,
+      "architecture": "AC-Onboard",
+      "protocol": "Tesla Powershare (Onboard 11.5 kW AC Inverter over NACS)",
+      "compatibleChargers": [
+        "tesla-powershare-gateway"
+      ],
+      "warrantyLimit": "Standard Tesla battery warranty; Powershare Home Backup stops discharging at user-configured reserve % (min 20%).",
+      "gatewayRequired": "Tesla Powershare Gateway (v3) OR existing Tesla Powerwall 3 + Backup Switch",
+      "estHardwareCostUsd": "$2,500\u2013$3,200 (Gateway + Universal Wall Connector)",
+      "estInstalledCostUsd": "$4,000\u2013$6,500 installed (or ~$0 extra with Powerwall 3)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.tesla.com/powershare",
+      "summary": "Uses an onboard 11.5 kW AC bidirectional inverter \u2014 eliminating the expensive external DC wallbox and cutting hardware cost roughly in half compared to CCS DC rivals.",
+      "caveat": "Closed Tesla ecosystem: requires Powershare Gateway or Powerwall 3 + Universal Wall Connector. Also includes a 240V 40A bed outlet (9.6 kW V2L).",
+      "sources": [
+        {
+          "label": "Tesla Powershare Official",
+          "url": "https://www.tesla.com/powershare"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/tesla-cybertruck/"
+    },
+    {
+      "slug": "tesla-model-y-powershare",
+      "code": "V2H-TSL-MY26",
+      "name": "Tesla Model Y (Oct 2026+ Powershare)",
+      "maker": "Tesla",
+      "modelYears": "Ordered Oct 1, 2026+ (US/PR)",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 75,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "none",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 11.5,
+      "maxV2lKw": 2.4,
+      "architecture": "AC-Onboard",
+      "protocol": "Tesla Powershare (PCS2 Lite Onboard Bidirectional Inverter)",
+      "compatibleChargers": [
+        "tesla-powershare-gateway"
+      ],
+      "warrantyLimit": "Covered under standard Tesla 8-year battery warranty when paired with official Powershare Gateway or Powerwall 3.",
+      "gatewayRequired": "Tesla Powerwall 3 OR Powershare Gateway + Wall Connector Gen 3 / Universal",
+      "estHardwareCostUsd": "$2,500\u2013$3,200 (Gateway + Wall Connector)",
+      "estInstalledCostUsd": "$4,000\u2013$6,500 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.tesla.com/powershare",
+      "summary": "Starting with U.S. & Puerto Rico orders placed from October 1, 2026 onward, new Model Y builds include the PCS2 Lite onboard inverter enabling Powershare Home Backup.",
+      "caveat": "CRITICAL CUTOFF: Model Y vehicles built/ordered prior to October 1, 2026 lack the PCS2 Lite bidirectional hardware and CANNOT be upgraded via software.",
+      "sources": [
+        {
+          "label": "Tesla Powershare Official",
+          "url": "https://www.tesla.com/powershare"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/tesla-model-y-powershare/"
+    },
+    {
+      "slug": "tesla-model-3-powershare",
+      "code": "V2H-TSL-M326",
+      "name": "Tesla Model 3 (Oct 2026+ Powershare)",
+      "maker": "Tesla",
+      "modelYears": "Ordered Oct 1, 2026+ (US/PR)",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 75,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "none",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 11.5,
+      "maxV2lKw": 2.4,
+      "architecture": "AC-Onboard",
+      "protocol": "Tesla Powershare (PCS2 Lite Onboard Bidirectional Inverter)",
+      "compatibleChargers": [
+        "tesla-powershare-gateway"
+      ],
+      "warrantyLimit": "Standard Tesla battery warranty; configurable discharge floor.",
+      "gatewayRequired": "Tesla Powerwall 3 OR Powershare Gateway + Wall Connector",
+      "estHardwareCostUsd": "$2,500\u2013$3,200",
+      "estInstalledCostUsd": "$4,000\u2013$6,500 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.tesla.com/powershare",
+      "summary": "High-volume sedan gaining native Powershare Home Backup for orders placed from October 1, 2026 onward in the United States and Puerto Rico.",
+      "caveat": "Pre-October 2026 Model 3 sedans (including early Highland refreshes) lack bidirectional PCS2 Lite hardware.",
+      "sources": [
+        {
+          "label": "Tesla Powershare Official",
+          "url": "https://www.tesla.com/powershare"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/tesla-model-3-powershare/"
+    },
+    {
+      "slug": "kia-ev9",
+      "code": "V2H-KIA-EV9",
+      "name": "Kia EV9",
+      "maker": "Kia",
+      "modelYears": "2024\u20132026",
+      "regions": [
+        "US",
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 99.8,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "pilot",
+      "v2lStatus": "native",
+      "maxV2hKw": 12,
+      "maxV2lKw": 3.6,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 CCS DC Bidirectional (Wallbox Quasar 2 launch partner)",
+      "compatibleChargers": [
+        "wallbox-quasar-2",
+        "sigenergy-sigenstor-dc",
+        "enphase-iq-bidirectional"
+      ],
+      "warrantyLimit": "Standard Kia 10 yr / 100k mi (US) or 7 yr (EU) battery warranty; V2H requires certified partner hardware.",
+      "gatewayRequired": "Wallbox Power Recovery Unit (PRU) or Sigenergy Sigen Gateway",
+      "estHardwareCostUsd": "$6,440 (Quasar 2 + PRU bundle)",
+      "estInstalledCostUsd": "$9,000\u2013$13,000 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.kia.com/us/en/ev9",
+      "summary": "Flagship 3-row 800V SUV and the commercial launch vehicle for the Wallbox Quasar 2 CCS DC bidirectional charger in North America, delivering up to 12 kW backup plus 3.6 kW V2L.",
+      "caveat": "Requires 99.8 kWh Long Range battery pack and Wallbox Quasar 2 + Power Recovery Unit; state-by-state utility rollouts are expanding through 2026.",
+      "sources": [
+        {
+          "label": "Kia EV9 Specs",
+          "url": "https://www.kia.com/us/en/ev9"
+        },
+        {
+          "label": "Wallbox Quasar 2",
+          "url": "https://wallbox.com/en_us/quasar-2-v2h-bidirectional-ev-charger"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/kia-ev9/"
+    },
+    {
+      "slug": "chevrolet-silverado-ev",
+      "code": "V2H-GM-SILV",
+      "name": "Chevrolet Silverado EV",
+      "maker": "General Motors",
+      "modelYears": "2024\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 205,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "pilot",
+      "v2lStatus": "native",
+      "maxV2hKw": 9.6,
+      "maxV2lKw": 10.2,
+      "architecture": "DC-CCS",
+      "protocol": "GM Energy V2H (CCS DC via PowerShift Charger + Inverter)",
+      "compatibleChargers": [
+        "gm-energy-v2h-bundle"
+      ],
+      "warrantyLimit": "Covered under GM 8 yr / 100k mi Ultium battery warranty with GM Energy V2H Bundle.",
+      "gatewayRequired": "GM Energy V2H Enablement Kit (Inverter + Home Hub + Dark Start Battery)",
+      "estHardwareCostUsd": "$6,299\u2013$7,198 (GM Energy V2H Bundle)",
+      "estInstalledCostUsd": "$9,500\u2013$13,500 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://gmenergy.gm.com/",
+      "summary": "Massive 205 kWh Ultium pack \u2014 the single longest residential outage endurance on the market (nearly 7 days of normal 30 kWh/day home usage, or 14+ days on essentials).",
+      "caveat": "Locked to GM Energy V2H hardware ecosystem ($6,299\u2013$7,198 hardware before electrician labor). Also delivers 10.2 kW offboard power via bed outlets.",
+      "sources": [
+        {
+          "label": "GM Energy V2H",
+          "url": "https://gmenergy.gm.com/"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/chevrolet-silverado-ev/"
+    },
+    {
+      "slug": "gmc-sierra-ev",
+      "code": "V2H-GM-SIER",
+      "name": "GMC Sierra EV",
+      "maker": "General Motors",
+      "modelYears": "2024\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 205,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "pilot",
+      "v2lStatus": "native",
+      "maxV2hKw": 9.6,
+      "maxV2lKw": 10.2,
+      "architecture": "DC-CCS",
+      "protocol": "GM Energy V2H (CCS DC)",
+      "compatibleChargers": [
+        "gm-energy-v2h-bundle"
+      ],
+      "warrantyLimit": "Covered under GM 8 yr / 100k mi EV propulsion battery warranty.",
+      "gatewayRequired": "GM Energy V2H Enablement Kit",
+      "estHardwareCostUsd": "$6,299\u2013$7,198",
+      "estInstalledCostUsd": "$9,500\u2013$13,500 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://gmenergy.gm.com/",
+      "summary": "Shares the Silverado EV 205 kWh Max Range battery and full 9.6 kW GM Energy whole-home backup plus 10.2 kW bed power export.",
+      "caveat": "Requires GM Energy PowerShift Charger + V2H Enablement Kit; third-party DC chargers not yet certified by GM.",
+      "sources": [
+        {
+          "label": "GM Energy V2H",
+          "url": "https://gmenergy.gm.com/"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/gmc-sierra-ev/"
+    },
+    {
+      "slug": "chevrolet-equinox-ev",
+      "code": "V2H-GM-EQNX",
+      "name": "Chevrolet Equinox EV",
+      "maker": "General Motors",
+      "modelYears": "2024\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 85,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "planned",
+      "v2lStatus": "none",
+      "maxV2hKw": 9.6,
+      "maxV2lKw": null,
+      "architecture": "DC-CCS",
+      "protocol": "GM Energy V2H (CCS DC)",
+      "compatibleChargers": [
+        "gm-energy-v2h-bundle"
+      ],
+      "warrantyLimit": "Covered under GM 8 yr / 100k mi battery warranty when using GM Energy hardware.",
+      "gatewayRequired": "GM Energy V2H Enablement Kit",
+      "estHardwareCostUsd": "$6,299\u2013$7,198",
+      "estInstalledCostUsd": "$9,500\u2013$13,000 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://gmenergy.gm.com/",
+      "summary": "The most affordable true whole-home V2H vehicle in North America (~$35k vehicle MSRP with 85 kWh usable Ultium pack supporting 9.6 kW backup).",
+      "caveat": "No built-in V2L 120V AC cabin outlet; requires the full GM Energy V2H bundle to pull backup power out of the pack.",
+      "sources": [
+        {
+          "label": "GM Energy Supported Vehicles",
+          "url": "https://gmenergy.gm.com/"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/chevrolet-equinox-ev/"
+    },
+    {
+      "slug": "chevrolet-blazer-ev",
+      "code": "V2H-GM-BLZR",
+      "name": "Chevrolet Blazer EV",
+      "maker": "General Motors",
+      "modelYears": "2024\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 85,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "planned",
+      "v2lStatus": "none",
+      "maxV2hKw": 9.6,
+      "maxV2lKw": null,
+      "architecture": "DC-CCS",
+      "protocol": "GM Energy V2H (CCS DC)",
+      "compatibleChargers": [
+        "gm-energy-v2h-bundle"
+      ],
+      "warrantyLimit": "Covered under GM 8 yr / 100k mi Ultium warranty.",
+      "gatewayRequired": "GM Energy V2H Enablement Kit",
+      "estHardwareCostUsd": "$6,299\u2013$7,198",
+      "estInstalledCostUsd": "$9,500\u2013$13,000 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://gmenergy.gm.com/",
+      "summary": "Midsize Ultium SUV (85\u2013102 kWh) fully enabled for 9.6 kW whole-home backup via the GM Energy V2H bundle.",
+      "caveat": "Requires GM Energy proprietary kit; SS trim upgrades battery to 102 kWh usable.",
+      "sources": [
+        {
+          "label": "GM Energy",
+          "url": "https://gmenergy.gm.com/"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/chevrolet-blazer-ev/"
+    },
+    {
+      "slug": "cadillac-escalade-iq",
+      "code": "V2H-GM-ESCIQ",
+      "name": "Cadillac Escalade IQ",
+      "maker": "General Motors",
+      "modelYears": "2025\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 205,
+      "v2hStatus": "proprietary",
+      "v2gStatus": "planned",
+      "v2lStatus": "native",
+      "maxV2hKw": 9.6,
+      "maxV2lKw": 7.2,
+      "architecture": "DC-CCS",
+      "protocol": "GM Energy V2H (CCS DC)",
+      "compatibleChargers": [
+        "gm-energy-v2h-bundle"
+      ],
+      "warrantyLimit": "GM 8 yr / 100k mi Ultium warranty.",
+      "gatewayRequired": "GM Energy V2H Enablement Kit",
+      "estHardwareCostUsd": "$6,299\u2013$7,198",
+      "estInstalledCostUsd": "$9,500\u2013$13,500 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://gmenergy.gm.com/",
+      "summary": "Luxury 205 kWh SUV delivering nearly a week of whole-home backup via GM Energy V2H plus 7.2 kW offboard power.",
+      "caveat": "Proprietary GM Energy bundle required.",
+      "sources": [
+        {
+          "label": "GM Energy",
+          "url": "https://gmenergy.gm.com/"
+        }
+      ],
+      "statusLabel": "Live (Proprietary Kit)",
+      "profileUrl": "https://v2hdb.com/vehicle/cadillac-escalade-iq/"
+    },
+    {
+      "slug": "bmw-ix3-neue-klasse",
+      "code": "V2H-BMW-NKIX3",
+      "name": "BMW iX3 (Neue Klasse)",
+      "maker": "BMW",
+      "modelYears": "2026+",
+      "regions": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "usableKwh": 108,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "live",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 11,
+      "maxV2lKw": 3.7,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 DC Bidirectional (BMW Wallbox Professional + E.ON / Solarwatt)",
+      "compatibleChargers": [
+        "bmw-wallbox-professional",
+        "sigenergy-sigenstor-dc",
+        "enphase-iq-bidirectional"
+      ],
+      "warrantyLimit": "BMW Gen6 cylindrical cell battery warranty covers approved BMW Wallbox Professional V2H & E.ON V2G tariff cycles.",
+      "gatewayRequired": "BMW Smart Energy Module / Solarwatt HEMS (for solar self-consumption & grid metering)",
+      "estHardwareCostUsd": "\u20ac3,500\u2013\u20ac4,800 est. (Wallbox Pro + Energy Module)",
+      "estInstalledCostUsd": "\u20ac5,500\u2013\u20ac8,000 installed (EU)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.bmwgroup.com/en/news/general/2025/bidirectional-charging.html",
+      "summary": "First Neue Klasse production EV shipping with live commercial 11 kW DC V2H & V2G across Germany, Austria, Sweden, and the Netherlands via My BMW App and E.ON V2G tariffs.",
+      "caveat": "Commercial V2G tariff rollout starts in Germany (E.ON) and select EU countries; North American V2H gateway rollout follows separately.",
+      "sources": [
+        {
+          "label": "BMW Group Bidirectional Press",
+          "url": "https://www.bmwgroup.com/en/news/general/2025/bidirectional-charging.html"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/bmw-ix3-neue-klasse/"
+    },
+    {
+      "slug": "vw-id4",
+      "code": "V2H-VW-ID4",
+      "name": "Volkswagen ID.4 (77 kWh \u00b7 SW 3.5+)",
+      "maker": "Volkswagen",
+      "modelYears": "2023\u20132026 (77 kWh Pro / GTX)",
+      "regions": [
+        "EU",
+        "UK"
+      ],
+      "usableKwh": 77,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "pilot",
+      "v2lStatus": "none",
+      "maxV2hKw": 10,
+      "maxV2lKw": null,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 DC Bidirectional (MEB 77 kWh + ID. Software 3.5+)",
+      "compatibleChargers": [
+        "ambibox-11kw-dc",
+        "sigenergy-sigenstor-dc",
+        "wallbox-quasar-2"
+      ],
+      "warrantyLimit": "HARD SOFTWARE CAP: VW automatically disables bidirectional discharge after 10,000 kWh total discharged OR 4,000 operating hours (whichever comes first).",
+      "gatewayRequired": "HagerEnergy / E3/DC S10 E COMPACT or certified DC HEMS gateway (VDE-AR-N 4105)",
+      "estHardwareCostUsd": "\u20ac4,500\u2013\u20ac6,500 (DC Wallbox + HEMS)",
+      "estInstalledCostUsd": "\u20ac6,500\u2013\u20ac9,500 installed (EU)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.volkswagen.de/de/elektrofahrzeuge/laden-und-reichweite/bidirektionales-laden.html",
+      "summary": "Widely available European MEB SUV supporting 10 kW DC V2H on 77 kWh packs with ID. Software 3.5 or newer.",
+      "caveat": "WATCH THE CAP: 10,000 kWh total lifetime discharge cap (~130 full cycles, or ~2\u20133 years of daily 10 kWh cycling) + 52 kWh small-battery trims are NOT supported.",
+      "sources": [
+        {
+          "label": "VW Bidirectional Charging (DE)",
+          "url": "https://www.volkswagen.de/de/elektrofahrzeuge/laden-und-reichweite/bidirektionales-laden.html"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/vw-id4/"
+    },
+    {
+      "slug": "vw-id7",
+      "code": "V2H-VW-ID7",
+      "name": "Volkswagen ID.7 (77 / 86 kWh)",
+      "maker": "Volkswagen",
+      "modelYears": "2024\u20132026",
+      "regions": [
+        "EU",
+        "UK"
+      ],
+      "usableKwh": 86,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "pilot",
+      "v2lStatus": "none",
+      "maxV2hKw": 10,
+      "maxV2lKw": null,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 DC Bidirectional (ID. Software 4.0/5.0+)",
+      "compatibleChargers": [
+        "ambibox-11kw-dc",
+        "sigenergy-sigenstor-dc",
+        "wallbox-quasar-2"
+      ],
+      "warrantyLimit": "HARD SOFTWARE CAP: 10,000 kWh cumulative discharged OR 4,000 bidirectional operating hours.",
+      "gatewayRequired": "Certified DC V2H HEMS (E3/DC / ambibox / Sigenergy)",
+      "estHardwareCostUsd": "\u20ac4,500\u2013\u20ac6,500",
+      "estInstalledCostUsd": "\u20ac6,500\u2013\u20ac9,500 installed (EU)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.volkswagen.de/de/elektrofahrzeuge/laden-und-reichweite/bidirektionales-laden.html",
+      "summary": "Flagship MEB sedan/Tourer with 77\u201386 kWh battery shipping with DC bidirectional V2H enabled out of the factory in Europe.",
+      "caveat": "Subject to the same VW Group 10,000 kWh / 4,000-hour cumulative discharge software limit.",
+      "sources": [
+        {
+          "label": "VW Bidirectional Charging (DE)",
+          "url": "https://www.volkswagen.de/de/elektrofahrzeuge/laden-und-reichweite/bidirektionales-laden.html"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/vw-id7/"
+    },
+    {
+      "slug": "vw-id-buzz",
+      "code": "V2H-VW-BUZZ",
+      "name": "Volkswagen ID. Buzz (77 / 86 kWh)",
+      "maker": "Volkswagen",
+      "modelYears": "2023\u20132026",
+      "regions": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "usableKwh": 86,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "pilot",
+      "v2lStatus": "none",
+      "maxV2hKw": 10,
+      "maxV2lKw": null,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 DC Bidirectional (EU active; US software pending)",
+      "compatibleChargers": [
+        "ambibox-11kw-dc",
+        "sigenergy-sigenstor-dc"
+      ],
+      "warrantyLimit": "10,000 kWh / 4,000 hr MEB software cap in EU.",
+      "gatewayRequired": "Certified DC HEMS Gateway",
+      "estHardwareCostUsd": "\u20ac4,500\u2013\u20ac6,500 (EU)",
+      "estInstalledCostUsd": "\u20ac6,500\u2013\u20ac9,500 installed (EU)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.volkswagen.de/de/elektrofahrzeuge/laden-und-reichweite/bidirektionales-laden.html",
+      "summary": "Electric van supporting 10 kW DC V2H in Europe on 77/86 kWh MEB packs with ID. Software 3.5+.",
+      "caveat": "North American ID. Buzz lacks certified UL 1741 V2H activation; EU models enforce the 10,000 kWh cap.",
+      "sources": [
+        {
+          "label": "VW Bidirectional Charging",
+          "url": "https://www.volkswagen.de/de/elektrofahrzeuge/laden-und-reichweite/bidirektionales-laden.html"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/vw-id-buzz/"
+    },
+    {
+      "slug": "renault-5-etech",
+      "code": "V2H-REN-R5",
+      "name": "Renault 5 E-Tech Electric",
+      "maker": "Renault",
+      "modelYears": "2025\u20132026",
+      "regions": [
+        "EU",
+        "UK"
+      ],
+      "usableKwh": 52,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "live",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 7,
+      "maxV2lKw": 3.7,
+      "architecture": "AC-Onboard",
+      "protocol": "ISO 15118-20 AC Bidirectional (Onboard Inverter + Mobilize PowerBox Verso)",
+      "compatibleChargers": [
+        "mobilize-powerbox-verso"
+      ],
+      "warrantyLimit": "8 yr / 160,000 km Renault battery warranty explicitly covers Mobilize V2G cycling in eligible countries.",
+      "gatewayRequired": "Mobilize PowerBox Verso AC Wallbox + Linky/Smart Meter + Mobilize Electricity Contract (France)",
+      "estHardwareCostUsd": "\u20ac1,500\u2013\u20ac2,000 (AC V2G Wallbox \u2014 3\u00d7 cheaper than DC!)",
+      "estInstalledCostUsd": "\u20ac2,200\u2013\u20ac3,200 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.mobilize.com/en/our-offers/powerbox/",
+      "summary": "Breakthrough affordable AC bidirectional EV: because the bidirectional inverter is built into the car, the home AC wallbox costs ~\u20ac1,500\u2013\u20ac2,000 instead of \u20ac6,000+ for DC.",
+      "caveat": "Commercial V2G grid-export tariff (with The Mobility House) launched first in France; Germany & UK rollouts depend on local smart-meter/grid rules. Base 95 hp trim omits AC V2G.",
+      "sources": [
+        {
+          "label": "Mobilize PowerBox Verso",
+          "url": "https://www.mobilize.com/en/our-offers/powerbox/"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/renault-5-etech/"
+    },
+    {
+      "slug": "volvo-ex90",
+      "code": "V2H-VLV-EX90",
+      "name": "Volvo EX90",
+      "maker": "Volvo",
+      "modelYears": "2025\u20132026",
+      "regions": [
+        "US",
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 107,
+      "v2hStatus": "pilot",
+      "v2gStatus": "pilot",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 11,
+      "maxV2lKw": 3.6,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 Bidirectional DC (SPA2 Hardware Ready)",
+      "compatibleChargers": [
+        "dcbel-ara",
+        "sigenergy-sigenstor-dc",
+        "enphase-iq-bidirectional"
+      ],
+      "warrantyLimit": "Volvo 8 yr / 100k mi battery warranty; approved V2H/V2G managed through Volvo Cars App.",
+      "gatewayRequired": "dcbel Ara Home Energy Station (US) or certified DC V2H HEMS (EU)",
+      "estHardwareCostUsd": "$9,999 (dcbel Ara retail before rebates)",
+      "estInstalledCostUsd": "$12,000\u2013$16,000 installed (before state rebates)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.volvocars.com/us/cars/ex90-electric/",
+      "summary": "107 kWh flagship SUV built from day one for bidirectional V2H/V2G, participating in certified US utility pilots (CA/MA) and European home-energy ecosystems.",
+      "caveat": "Rollout is market-by-market and depends on certified charger availability (e.g. dcbel Ara in select US states) and OTA feature unlocks.",
+      "sources": [
+        {
+          "label": "Volvo EX90 Official",
+          "url": "https://www.volvocars.com/us/cars/ex90-electric/"
+        }
+      ],
+      "statusLabel": "Regional Pilot / Rollout",
+      "profileUrl": "https://v2hdb.com/vehicle/volvo-ex90/"
+    },
+    {
+      "slug": "polestar-3",
+      "code": "V2H-POL-P3",
+      "name": "Polestar 3",
+      "maker": "Polestar",
+      "modelYears": "2025\u20132026",
+      "regions": [
+        "US",
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 107,
+      "v2hStatus": "pilot",
+      "v2gStatus": "pilot",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 11,
+      "maxV2lKw": 3.6,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 DC Bidirectional (dcbel Ara US partner)",
+      "compatibleChargers": [
+        "dcbel-ara",
+        "sigenergy-sigenstor-dc"
+      ],
+      "warrantyLimit": "8 yr / 100k mi battery warranty; California V2H program backed by dcbel Ara.",
+      "gatewayRequired": "dcbel Ara Home Energy Station",
+      "estHardwareCostUsd": "$9,999 (dcbel Ara before CA rebates)",
+      "estInstalledCostUsd": "$12,000\u2013$16,000 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.polestar.com/us/polestar-3/",
+      "summary": "Shares the SPA2 107 kWh platform with the Volvo EX90 and is actively deploying V2H with dcbel Ara in California utility programs.",
+      "caveat": "Commercial V2H outside California/select EU pilots awaits broader certified charger distribution.",
+      "sources": [
+        {
+          "label": "Polestar 3 Official",
+          "url": "https://www.polestar.com/us/polestar-3/"
+        }
+      ],
+      "statusLabel": "Regional Pilot / Rollout",
+      "profileUrl": "https://v2hdb.com/vehicle/polestar-3/"
+    },
+    {
+      "slug": "nissan-leaf",
+      "code": "V2H-NIS-LEAF",
+      "name": "Nissan Leaf (ZE1 CHAdeMO)",
+      "maker": "Nissan",
+      "modelYears": "2018\u20132025 (CHAdeMO)",
+      "regions": [
+        "US",
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 59,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "live",
+      "v2lStatus": "none",
+      "maxV2hKw": 7.4,
+      "maxV2lKw": null,
+      "architecture": "CHAdeMO",
+      "protocol": "CHAdeMO V2G / V2H (Legacy gold standard)",
+      "compatibleChargers": [
+        "indra-bidi-v2g",
+        "wallbox-quasar-2"
+      ],
+      "warrantyLimit": "Nissan officially certified CHAdeMO V2G with Fermata Energy (US commercial) and Indra/Octopus (UK).",
+      "gatewayRequired": "CHAdeMO BiDi Charger (Indra / Wallbox Quasar 1 / Fermata FE-20)",
+      "estHardwareCostUsd": "$4,000\u2013$6,000 (where CHAdeMO units remain stocked)",
+      "estInstalledCostUsd": "$5,500\u2013$8,500 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.nissanusa.com/vehicles/electric-cars/leaf.html",
+      "summary": "The original global V2G workhorse with years of proven real-world utility dispatch on Octopus Power Pack (UK) and Fermata Energy (US) via CHAdeMO.",
+      "caveat": "CHAdeMO is being phased out on 2026+ EVs; do not invest in a new CHAdeMO-only wallbox unless you plan to keep your Leaf long-term.",
+      "sources": [
+        {
+          "label": "Nissan Leaf Official",
+          "url": "https://www.nissanusa.com/vehicles/electric-cars/leaf.html"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/nissan-leaf/"
+    },
+    {
+      "slug": "byd-atto-3",
+      "code": "V2H-BYD-ATTO3",
+      "name": "BYD Atto 3 (Blade LFP)",
+      "maker": "BYD",
+      "modelYears": "2023\u20132026",
+      "regions": [
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 60.5,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "live",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 12,
+      "maxV2lKw": 2.2,
+      "architecture": "DC-CCS",
+      "protocol": "CCS2 DC Bidirectional (Verified on Sigenergy SigenStor AU & Octopus Power Pack UK)",
+      "compatibleChargers": [
+        "sigenergy-sigenstor-dc",
+        "indra-bidi-v2g"
+      ],
+      "warrantyLimit": "LFP Blade chemistry excels at high cycle counts; check local regional distributor V2H warranty addendum.",
+      "gatewayRequired": "Sigenergy SigenStor + Sigen Gateway (AU/UK/EU)",
+      "estHardwareCostUsd": "A$8,500\u2013A$14,000 (SigenStor stack w/ DC module)",
+      "estInstalledCostUsd": "A$12,000\u2013A$18,000 installed (solar+storage+EV)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.byd.com/",
+      "summary": "One of the most popular real-world V2H/V2G pairings in Australia (Sigenergy SigenStor + Amber) and UK (Octopus Power Pack), powered by durable LFP Blade cells.",
+      "caveat": "Not sold in North America; verify firmware version with your Sigenergy or Octopus installer before relying on V2G export.",
+      "sources": [
+        {
+          "label": "Sigenergy SigenStor",
+          "url": "https://www.sigenergy.com/"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/byd-atto-3/"
+    },
+    {
+      "slug": "byd-sealion-7",
+      "code": "V2H-BYD-SL7",
+      "name": "BYD Sealion 7 (Blade LFP)",
+      "maker": "BYD",
+      "modelYears": "2025\u20132026",
+      "regions": [
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 82.5,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "pilot",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 12.5,
+      "maxV2lKw": 3.3,
+      "architecture": "DC-CCS",
+      "protocol": "CCS2 DC Bidirectional (Sigenergy SigenStor tested)",
+      "compatibleChargers": [
+        "sigenergy-sigenstor-dc"
+      ],
+      "warrantyLimit": "8 yr / 160,000 km Blade LFP battery warranty; confirm regional V2G terms.",
+      "gatewayRequired": "Sigenergy SigenStor DC Module + Gateway",
+      "estHardwareCostUsd": "A$9,000\u2013A$14,000 (SigenStor system)",
+      "estInstalledCostUsd": "A$13,000\u2013A$19,000 installed",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.byd.com/",
+      "summary": "82.5 kWh LFP family SUV with fast 3.3 kW V2L and verified DC V2H integration on Sigenergy SigenStor stacks in Australia and Europe.",
+      "caveat": "Outside Sigenergy DC ecosystems, V2G utility tariffs remain region-dependent.",
+      "sources": [
+        {
+          "label": "Sigenergy Compatibility",
+          "url": "https://www.sigenergy.com/"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/byd-sealion-7/"
+    },
+    {
+      "slug": "hyundai-ioniq-5",
+      "code": "V2H-HYU-I5",
+      "name": "Hyundai IONIQ 5",
+      "maker": "Hyundai",
+      "modelYears": "2022\u20132026",
+      "regions": [
+        "US",
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 84,
+      "v2hStatus": "v2l-only",
+      "v2gStatus": "pilot",
+      "v2lStatus": "adapter",
+      "maxV2hKw": null,
+      "maxV2lKw": 3.6,
+      "architecture": "V2L-Only",
+      "protocol": "AC V2L (1.9 kW US 120V / 3.6 kW EU/AU 230V); DC V2H software not yet consumer-unlocked",
+      "compatibleChargers": [],
+      "warrantyLimit": "V2L covered under 10 yr / 100k mi US battery warranty; stops automatically at 20% SoC floor.",
+      "gatewayRequired": "None for V2L (optional $600\u2013$1,200 manual transfer switch for critical 120V/230V circuits)",
+      "estHardwareCostUsd": "$200\u2013$350 (V2L Adapter; $800 w/ manual transfer switch)",
+      "estInstalledCostUsd": "$200 DIY or ~$1,500 w/ manual generator transfer switch",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5",
+      "summary": "Beloved for rock-solid V2L (1.9 kW in US, 3.6 kW in EU/UK/AU) that runs fridges, Wi-Fi, and space heaters during blackouts \u2014 but NOT yet consumer-unlocked for automatic whole-home DC V2H.",
+      "caveat": "DON\u2019T CONFUSE V2L WITH V2H: In the US, IONIQ 5 V2L is 120V / 15A (1.9 kW max) \u2014 enough for essentials via a manual transfer switch, NOT 240V central A/C or automatic seamless backup.",
+      "sources": [
+        {
+          "label": "Hyundai IONIQ 5 Specs",
+          "url": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5"
+        }
+      ],
+      "statusLabel": "V2L Outlet Only (No Whole-Home V2H)",
+      "profileUrl": "https://v2hdb.com/vehicle/hyundai-ioniq-5/"
+    },
+    {
+      "slug": "hyundai-ioniq-9",
+      "code": "V2H-HYU-I9",
+      "name": "Hyundai IONIQ 9",
+      "maker": "Hyundai",
+      "modelYears": "2026",
+      "regions": [
+        "US",
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 110.3,
+      "v2hStatus": "pending",
+      "v2gStatus": "planned",
+      "v2lStatus": "native",
+      "maxV2hKw": 11.5,
+      "maxV2lKw": 3.6,
+      "architecture": "DC-NACS",
+      "protocol": "NACS / CCS ISO 15118-20 Hardware-Ready (E-GMP 110.3 kWh)",
+      "compatibleChargers": [
+        "wallbox-quasar-2",
+        "enphase-iq-bidirectional"
+      ],
+      "warrantyLimit": "Hyundai 10 yr / 100k mi US battery warranty; official V2H partner charger list rolling out.",
+      "gatewayRequired": "Wallbox PRU or Enphase IQ Meter Collar (pending official Hyundai Home certification)",
+      "estHardwareCostUsd": "~$6,440 est. (external DC BiDi + Gateway)",
+      "estInstalledCostUsd": "$9,000\u2013$13,000 est.",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9",
+      "summary": "3-row 110.3 kWh E-GMP sibling to the Kia EV9 with native NACS port and built-in V2L \u2014 hardware-ready for DC V2H, pending official US charger certification.",
+      "caveat": "Verify official NACS bidirectional certification with Wallbox/Hyundai before buying external V2H hardware.",
+      "sources": [
+        {
+          "label": "Hyundai IONIQ 9",
+          "url": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9"
+        }
+      ],
+      "statusLabel": "Hardware-Ready (OTA Pending)",
+      "profileUrl": "https://v2hdb.com/vehicle/hyundai-ioniq-9/"
+    },
+    {
+      "slug": "kia-ev6",
+      "code": "V2H-KIA-EV6",
+      "name": "Kia EV6",
+      "maker": "Kia",
+      "modelYears": "2022\u20132026",
+      "regions": [
+        "US",
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 84,
+      "v2hStatus": "v2l-only",
+      "v2gStatus": "pilot",
+      "v2lStatus": "adapter",
+      "maxV2hKw": null,
+      "maxV2lKw": 3.6,
+      "architecture": "V2L-Only",
+      "protocol": "AC V2L (1.9 kW US / 3.6 kW EU/AU); selective V2H rollout trails EV9",
+      "compatibleChargers": [],
+      "warrantyLimit": "V2L covered under Kia battery warranty; auto-cutoff at 20% SoC.",
+      "gatewayRequired": "None for V2L (or manual transfer switch)",
+      "estHardwareCostUsd": "$200\u2013$350 V2L adapter",
+      "estInstalledCostUsd": "$200 DIY or ~$1,500 w/ manual transfer switch",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.kia.com/us/en/ev6",
+      "summary": "Fast-charging 800V crossover with reliable 1.9\u20133.6 kW V2L adapter export, though automatic whole-home Quasar 2 V2H launched exclusively on the larger EV9 first.",
+      "caveat": "Only purchase EV6 expecting V2L backup today unless Kia formally adds your model year to the Quasar 2 compatibility list.",
+      "sources": [
+        {
+          "label": "Kia EV6 Specs",
+          "url": "https://www.kia.com/us/en/ev6"
+        }
+      ],
+      "statusLabel": "V2L Outlet Only (No Whole-Home V2H)",
+      "profileUrl": "https://v2hdb.com/vehicle/kia-ev6/"
+    },
+    {
+      "slug": "rivian-r1s-r1t",
+      "code": "V2H-RIV-R1",
+      "name": "Rivian R1S / R1T (Gen 1 & Gen 2)",
+      "maker": "Rivian",
+      "modelYears": "2022\u20132026",
+      "regions": [
+        "US"
+      ],
+      "usableKwh": 141.5,
+      "v2hStatus": "pending",
+      "v2gStatus": "planned",
+      "v2lStatus": "native",
+      "maxV2hKw": 24,
+      "maxV2lKw": 1.5,
+      "architecture": "DC-CCS",
+      "protocol": "ISO 15118-20 DC Bidirectional Hardware Built-In (Awaiting Rivian Charger + OTA)",
+      "compatibleChargers": [
+        "enphase-iq-bidirectional"
+      ],
+      "warrantyLimit": "Pending Rivian official Bidirectional Home Charger release & warranty terms.",
+      "gatewayRequired": "Upcoming Rivian Bidirectional Home Charger (delayed) or certified ISO 15118-20 DC charger",
+      "estHardwareCostUsd": "TBD (official Rivian BiDi charger unreleased)",
+      "estInstalledCostUsd": "TBD",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://rivian.com/",
+      "summary": "Hardware-ready up to 24 kW DC on both Gen 1 and Gen 2 R1S/R1T (up to 141.5 kWh Max Pack), but Rivian has NOT yet shipped its official bidirectional home charger or OTA unlock.",
+      "caveat": "DO NOT BUY EXPECTING DAY-ONE V2H: Built-in cabin/bed outlets are capped at 1,500 W (120V/15A) until Rivian unlocks DC V2H.",
+      "sources": [
+        {
+          "label": "Rivian Official",
+          "url": "https://rivian.com/"
+        }
+      ],
+      "statusLabel": "Hardware-Ready (OTA Pending)",
+      "profileUrl": "https://v2hdb.com/vehicle/rivian-r1s-r1t/"
+    },
+    {
+      "slug": "lucid-gravity",
+      "code": "V2H-LUC-GRV",
+      "name": "Lucid Gravity",
+      "maker": "Lucid",
+      "modelYears": "2025\u20132026",
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "usableKwh": 120,
+      "v2hStatus": "pending",
+      "v2gStatus": "planned",
+      "v2lStatus": "adapter",
+      "maxV2hKw": 19.2,
+      "maxV2lKw": 9.6,
+      "architecture": "AC-Onboard",
+      "protocol": "Lucid Wunderbox Onboard Bidirectional + Connected Home Charging Station (Phased Rollout)",
+      "compatibleChargers": [],
+      "warrantyLimit": "Standard Lucid 8 yr / 100k mi battery warranty; full V2H gateway activation rolling out iteratively.",
+      "gatewayRequired": "Lucid Connected Home Charging Station + Transfer Switch (V2H activation phased)",
+      "estHardwareCostUsd": "$1,200 charger (+ transfer gateway TBD)",
+      "estInstalledCostUsd": "$4,000\u2013$7,000 est.",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://lucidmotors.com/gravity",
+      "summary": "900V flagship SUV featuring Lucid\u2019s bidirectional Wunderbox architecture (capable of 9.6 kW RangeXchange V2V and up to 19.2 kW future V2H).",
+      "caveat": "Full automated whole-home islanding backup remains in phased software/gateway rollout \u2014 check active activation status before relying on it.",
+      "sources": [
+        {
+          "label": "Lucid Gravity Official",
+          "url": "https://lucidmotors.com/gravity"
+        }
+      ],
+      "statusLabel": "Hardware-Ready (OTA Pending)",
+      "profileUrl": "https://v2hdb.com/vehicle/lucid-gravity/"
+    },
+    {
+      "slug": "ford-explorer-ev-eu",
+      "code": "V2H-FRD-EXPEU",
+      "name": "Ford Explorer EV / Capri (Europe MEB)",
+      "maker": "Ford",
+      "modelYears": "2024\u20132026 (Europe)",
+      "regions": [
+        "EU",
+        "UK"
+      ],
+      "usableKwh": 77,
+      "v2hStatus": "confirmed",
+      "v2gStatus": "pilot",
+      "v2lStatus": "none",
+      "maxV2hKw": 10,
+      "maxV2lKw": null,
+      "architecture": "DC-CCS",
+      "protocol": "MEB ISO 15118-20 DC Bidirectional (77 / 79 kWh packs)",
+      "compatibleChargers": [
+        "ambibox-11kw-dc",
+        "sigenergy-sigenstor-dc"
+      ],
+      "warrantyLimit": "Follows VW MEB platform bidirectional discharge guidelines (10,000 kWh / 4,000 hr cap).",
+      "gatewayRequired": "Certified EU DC V2H Wallbox + HEMS",
+      "estHardwareCostUsd": "\u20ac4,500\u2013\u20ac6,500",
+      "estInstalledCostUsd": "\u20ac6,500\u2013\u20ac9,500 installed (EU)",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.ford.eu/",
+      "summary": "Built on Volkswagen\u2019s MEB architecture in Cologne, bringing 10 kW DC V2H capability to Ford\u2019s European SUV lineup.",
+      "caveat": "Europe-only model (unrelated to North American gas Explorer); shares MEB DC wallbox requirement and discharge limits.",
+      "sources": [
+        {
+          "label": "Ford Europe",
+          "url": "https://www.ford.eu/"
+        }
+      ],
+      "statusLabel": "Confirmed Open V2H",
+      "profileUrl": "https://v2hdb.com/vehicle/ford-explorer-ev-eu/"
+    },
+    {
+      "slug": "mg4-ev",
+      "code": "V2H-MG-MG4",
+      "name": "MG4 EV",
+      "maker": "MG Motor",
+      "modelYears": "2023\u20132026",
+      "regions": [
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "usableKwh": 64,
+      "v2hStatus": "v2l-only",
+      "v2gStatus": "none",
+      "v2lStatus": "adapter",
+      "maxV2hKw": null,
+      "maxV2lKw": 2.2,
+      "architecture": "V2L-Only",
+      "protocol": "AC V2L via Type 2 Adapter (2.2 kW max)",
+      "compatibleChargers": [],
+      "warrantyLimit": "MG 7 yr warranty covers V2L; no official whole-home V2H/V2G firmware.",
+      "gatewayRequired": "None (Type 2 V2L discharge cable only)",
+      "estHardwareCostUsd": "\u00a3120\u2013\u00a3200 V2L cable",
+      "estInstalledCostUsd": "\u00a3120\u2013\u00a3200 DIY",
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.mg.co.uk/new-cars/mg4-ev",
+      "summary": "Popular budget hatchback in UK, EU, and Australia with affordable 2.2 kW V2L outage power \u2014 frequently mistaken for a V2H car.",
+      "caveat": "V2L ONLY: Cannot connect to a Wallbox Quasar 2 or Sigenergy DC V2H system for whole-home automatic backup.",
+      "sources": [
+        {
+          "label": "MG4 EV UK",
+          "url": "https://www.mg.co.uk/new-cars/mg4-ev"
+        }
+      ],
+      "statusLabel": "V2L Outlet Only (No Whole-Home V2H)",
+      "profileUrl": "https://v2hdb.com/vehicle/mg4-ev/"
+    }
+  ],
+  "chargers": [
+    {
+      "slug": "wallbox-quasar-2",
+      "code": "CHG-WBX-Q2",
+      "name": "Wallbox Quasar 2 + Power Recovery Unit",
+      "maker": "Wallbox",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CCS1 (US) / CCS2 (EU)",
+      "maxDischargeKw": 12,
+      "maxChargeKw": 12,
+      "regions": [
+        "US",
+        "EU",
+        "UK"
+      ],
+      "gridCerts": "UL 1741 SA/SB, IEEE 1547, ISO 15118-20",
+      "requiresGateway": "Wallbox Power Recovery Unit (PRU) \u2014 included in $6,440 bundle",
+      "blackStart": true,
+      "hardwarePriceDisplay": "$6,440 (Quasar 2 + PRU)",
+      "hardwarePriceMinUsd": 6440,
+      "estInstalledDisplay": "$9,000\u2013$13,000 installed",
+      "compatibleVehicles": [
+        "kia-ev9",
+        "hyundai-ioniq-9",
+        "vw-id4",
+        "vw-id7"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://wallbox.com/en_us/quasar-2-v2h-bidirectional-ev-charger",
+      "summary": "First widely shipping CCS DC bidirectional wallbox in North America \u2014 delivers up to 12 kW home backup with automatic blackout switchover via the bundled Power Recovery Unit.",
+      "caveat": "Requires electrician installation of both the 12 kW DC charger and PRU transfer switch; initial US vehicle rollout centers on Kia EV9 while other OEMs finalize ISO 15118-20 unlocks.",
+      "sources": [
+        {
+          "label": "Wallbox Quasar 2 Official",
+          "url": "https://wallbox.com/en_us/quasar-2-v2h-bidirectional-ev-charger"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/wallbox-quasar-2/"
+    },
+    {
+      "slug": "tesla-powershare-gateway",
+      "code": "CHG-TSL-PSH",
+      "name": "Tesla Powershare Gateway + Wall Connector",
+      "maker": "Tesla",
+      "stage": "shipping",
+      "architecture": "AC",
+      "connector": "NACS (Tesla)",
+      "maxDischargeKw": 11.5,
+      "maxChargeKw": 11.5,
+      "regions": [
+        "US"
+      ],
+      "gridCerts": "UL 1741, UL 916 (US / Puerto Rico)",
+      "requiresGateway": "Powershare Gateway v3 (or existing Powerwall 3 + Backup Switch)",
+      "blackStart": true,
+      "hardwarePriceDisplay": "$2,500\u2013$3,200",
+      "hardwarePriceMinUsd": 2500,
+      "estInstalledDisplay": "$4,000\u2013$6,500 installed",
+      "compatibleVehicles": [
+        "tesla-cybertruck",
+        "tesla-model-y-powershare",
+        "tesla-model-3-powershare"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.tesla.com/powershare",
+      "summary": "Cheapest whole-home automatic V2H hardware in North America because the 11.5 kW AC inverter lives inside the vehicle rather than the wallbox.",
+      "caveat": "Strictly Tesla-only: works with Cybertruck and new Model 3/Y ordered from Oct 1, 2026 onward. If you already own a Powerwall 3, you skip the separate Gateway cost entirely.",
+      "sources": [
+        {
+          "label": "Tesla Powershare",
+          "url": "https://www.tesla.com/powershare"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/tesla-powershare-gateway/"
+    },
+    {
+      "slug": "ford-charge-station-pro-his",
+      "code": "CHG-FRD-HIS",
+      "name": "Ford Charge Station Pro + Sunrun HIS",
+      "maker": "Ford / Sunrun",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CCS1 (Proprietary pins)",
+      "maxDischargeKw": 9.6,
+      "maxChargeKw": 19.2,
+      "regions": [
+        "US"
+      ],
+      "gridCerts": "UL 1741 SA, IEEE 1547",
+      "requiresGateway": "Sunrun Home Integration System (Delta Inverter + MID + Dark Start Battery)",
+      "blackStart": true,
+      "hardwarePriceDisplay": "$5,205 ($3,895 HIS + $1,310 FCSP)",
+      "hardwarePriceMinUsd": 5205,
+      "estInstalledDisplay": "$8,900\u2013$12,000+ installed",
+      "compatibleVehicles": [
+        "ford-f150-lightning"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.ford.com/trucks/f150/f150-lightning/features/intelligent-backup-power/",
+      "summary": "Battle-tested 9.6 kW whole-home backup system for the Ford F-150 Lightning with automatic outage isolation and dark-start capability.",
+      "caveat": "Only works with Ford F-150 Lightning; installation requires 100A circuit wiring if you also want full 19.2 kW charging speed.",
+      "sources": [
+        {
+          "label": "Ford Intelligent Backup Power",
+          "url": "https://www.ford.com/trucks/f150/f150-lightning/features/intelligent-backup-power/"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/ford-charge-station-pro-his/"
+    },
+    {
+      "slug": "gm-energy-v2h-bundle",
+      "code": "CHG-GM-V2H",
+      "name": "GM Energy V2H Bundle (PowerShift + Enablement Kit)",
+      "maker": "GM Energy",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CCS1 (GM Ultium)",
+      "maxDischargeKw": 9.6,
+      "maxChargeKw": 19.2,
+      "regions": [
+        "US"
+      ],
+      "gridCerts": "UL 1741 SA/SB, IEEE 1547",
+      "requiresGateway": "GM Energy V2H Enablement Kit (included in bundle)",
+      "blackStart": true,
+      "hardwarePriceDisplay": "$6,299\u2013$7,198",
+      "hardwarePriceMinUsd": 6299,
+      "estInstalledDisplay": "$9,500\u2013$13,500 installed",
+      "compatibleVehicles": [
+        "chevrolet-silverado-ev",
+        "gmc-sierra-ev",
+        "chevrolet-equinox-ev",
+        "chevrolet-blazer-ev",
+        "cadillac-escalade-iq"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://gmenergy.gm.com/",
+      "summary": "Turnkey 9.6 kW V2H backup stack supporting the broadest family of North American trucks and SUVs across Chevrolet, GMC, and Cadillac Ultium platforms.",
+      "caveat": "Closed to GM Ultium EVs; optional GM Energy PowerBank home battery can be stacked later for seamless solar + dark-start storage.",
+      "sources": [
+        {
+          "label": "GM Energy Store",
+          "url": "https://gmenergy.gm.com/"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/gm-energy-v2h-bundle/"
+    },
+    {
+      "slug": "sigenergy-sigenstor-dc",
+      "code": "CHG-SIG-DC25",
+      "name": "Sigenergy SigenStor EV DC Module (12.5 / 25 kW)",
+      "maker": "Sigenergy",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CCS2 (EU / UK / AU)",
+      "maxDischargeKw": 25,
+      "maxChargeKw": 25,
+      "regions": [
+        "AU",
+        "EU",
+        "UK"
+      ],
+      "gridCerts": "AS/NZS 4777.2 (CEC AU), VDE-AR-N 4105 (DE), ENA G99 (UK), ISO 15118-20",
+      "requiresGateway": "Sigenergy Sigen Energy Controller + Sigen Gateway (modular stack)",
+      "blackStart": true,
+      "hardwarePriceDisplay": "~$4,200 module (~$9K\u2013$14K full stack)",
+      "hardwarePriceMinUsd": 9000,
+      "estInstalledDisplay": "$11,000\u2013$18,000 installed (solar+battery+V2H)",
+      "compatibleVehicles": [
+        "byd-atto-3",
+        "byd-sealion-7",
+        "kia-ev9",
+        "vw-id4",
+        "vw-id7",
+        "bmw-ix3-neue-klasse",
+        "volvo-ex90",
+        "polestar-3"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.sigenergy.com/",
+      "summary": "The breakout modular solar + home battery + 25 kW DC bidirectional EV charger stack \u2014 shipping now across Australia (CEC approved), UK, and Germany.",
+      "caveat": "DC-coupled directly into the SigenStor inverter/battery tower (not a standalone wallbox); single-phase homes cap grid discharge at local inverter limits (~10\u201312 kW) unless drawing from stack.",
+      "sources": [
+        {
+          "label": "Sigenergy SigenStor Official",
+          "url": "https://www.sigenergy.com/"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/sigenergy-sigenstor-dc/"
+    },
+    {
+      "slug": "enphase-iq-bidirectional",
+      "code": "CHG-ENP-IQB",
+      "name": "Enphase IQ Bidirectional EV Charger",
+      "maker": "Enphase Energy",
+      "stage": "pilot",
+      "architecture": "DC",
+      "connector": "NACS / CCS1 (US) \u00b7 CCS2 (EU/UK)",
+      "maxDischargeKw": 11.5,
+      "maxChargeKw": 11.5,
+      "regions": [
+        "US",
+        "EU",
+        "UK"
+      ],
+      "gridCerts": "Targeting UL 1741 SB, IEEE 1547, VDE-AR-N 4105 (DE), ENA G99 (UK), ISO 15118-20",
+      "requiresGateway": "Enphase IQ Meter Collar + IQ Combiner / System Controller",
+      "blackStart": true,
+      "hardwarePriceDisplay": "TBD (Pilot / 2027 volume ramp)",
+      "hardwarePriceMinUsd": null,
+      "estInstalledDisplay": "TBD",
+      "compatibleVehicles": [
+        "kia-ev9",
+        "hyundai-ioniq-9",
+        "volvo-ex90",
+        "bmw-ix3-neue-klasse",
+        "rivian-r1s-r1t"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://enphase.com/ev-chargers/bidirectional",
+      "summary": "Universal ISO 15118-20 DC bidirectional charger engineered to integrate natively with Enphase IQ8 microinverters and the simplified IQ Meter Collar for dark-start backup.",
+      "caveat": "Still scaling from CharIN interoperability trials & utility pilots toward broad commercial retail in late 2026 / 2027.",
+      "sources": [
+        {
+          "label": "Enphase Bidirectional Platform",
+          "url": "https://enphase.com/ev-chargers/bidirectional"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/enphase-iq-bidirectional/"
+    },
+    {
+      "slug": "dcbel-ara",
+      "code": "CHG-DCB-ARA",
+      "name": "dcbel Ara Home Energy Station",
+      "maker": "dcbel",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CCS1 / NACS (DC) + J1772 (AC)",
+      "maxDischargeKw": 15.2,
+      "maxChargeKw": 15.2,
+      "regions": [
+        "US"
+      ],
+      "gridCerts": "UL 1741 SA/SB, IEEE 1547, ISO 15118-20",
+      "requiresGateway": "Integrated solar inverter + automatic blackout islanding transfer relay",
+      "blackStart": true,
+      "hardwarePriceDisplay": "$9,999 retail (before rebates)",
+      "hardwarePriceMinUsd": 9999,
+      "estInstalledDisplay": "$12,500\u2013$16,500 installed (before CA rebates)",
+      "compatibleVehicles": [
+        "volvo-ex90",
+        "polestar-3"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.dcbel.energy/ara/",
+      "summary": "All-in-one residential solar string inverter + dual EV charger (up to 15.2 kW DC bidirectional) actively deploying with Polestar 3 and Volvo EX90 in California.",
+      "caveat": "High $9,999 sticker price makes most sense when replacing a solar inverter or claiming California/state V2H rebates.",
+      "sources": [
+        {
+          "label": "dcbel Ara Official",
+          "url": "https://www.dcbel.energy/ara/"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/dcbel-ara/"
+    },
+    {
+      "slug": "mobilize-powerbox-verso",
+      "code": "CHG-MOB-VRS",
+      "name": "Mobilize PowerBox Verso (AC V2G)",
+      "maker": "Mobilize / Renault",
+      "stage": "shipping",
+      "architecture": "AC",
+      "connector": "Type 2 AC (ISO 15118-20)",
+      "maxDischargeKw": 7,
+      "maxChargeKw": 22,
+      "regions": [
+        "EU"
+      ],
+      "gridCerts": "ISO 15118-20 AC V2G, French Enedis Linky Certified",
+      "requiresGateway": "Mobilize Electricity Contract (powered by The Mobility House)",
+      "blackStart": false,
+      "hardwarePriceDisplay": "~\u20ac1,500\u2013\u20ac2,000",
+      "hardwarePriceMinUsd": 1750,
+      "estInstalledDisplay": "\u20ac2,200\u2013\u20ac3,200 installed",
+      "compatibleVehicles": [
+        "renault-5-etech"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.mobilize.com/en/our-offers/powerbox/",
+      "summary": "Europe\u2019s lowest-cost mass-market V2G wallbox \u2014 leverages the Renault 5 E-Tech onboard AC bidirectional inverter to slash charger hardware cost by ~70%.",
+      "caveat": "Grid-tied V2G revenue/bill-credit focus (no off-grid blackout islanding); commercial electricity contract launched first in France.",
+      "sources": [
+        {
+          "label": "Mobilize PowerBox",
+          "url": "https://www.mobilize.com/en/our-offers/powerbox/"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/mobilize-powerbox-verso/"
+    },
+    {
+      "slug": "bmw-wallbox-professional",
+      "code": "CHG-BMW-PRO",
+      "name": "BMW Wallbox Professional (DC BiDi)",
+      "maker": "BMW",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CCS2 (Europe)",
+      "maxDischargeKw": 11,
+      "maxChargeKw": 11,
+      "regions": [
+        "EU"
+      ],
+      "gridCerts": "VDE-AR-N 4105 (DE), ISO 15118-20",
+      "requiresGateway": "BMW Smart Energy Module / Solarwatt HEMS + E.ON V2G Tariff (for V2G)",
+      "blackStart": false,
+      "hardwarePriceDisplay": "~\u20ac3,500\u2013\u20ac4,500 est.",
+      "hardwarePriceMinUsd": 3900,
+      "estInstalledDisplay": "\u20ac5,500\u2013\u20ac8,000 installed (EU)",
+      "compatibleVehicles": [
+        "bmw-ix3-neue-klasse"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.bmwgroup.com/en/news/general/2025/bidirectional-charging.html",
+      "summary": "Dedicated 11 kW DC bidirectional wallbox launching alongside the Neue Klasse BMW iX3 for PV solar self-consumption (V2H) and E.ON grid-market earnings (V2G) in Europe.",
+      "caveat": "Initial release targets grid-connected solar storage & E.ON V2G tariffs in Germany, Austria, Sweden, and the Netherlands.",
+      "sources": [
+        {
+          "label": "BMW Bidirectional Press",
+          "url": "https://www.bmwgroup.com/en/news/general/2025/bidirectional-charging.html"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/bmw-wallbox-professional/"
+    },
+    {
+      "slug": "ambibox-11kw-dc",
+      "code": "CHG-AMB-11DC",
+      "name": "ambibox 11 kW DC Bidirectional Wallbox",
+      "maker": "ambibox",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CCS2 (EU)",
+      "maxDischargeKw": 11,
+      "maxChargeKw": 11,
+      "regions": [
+        "EU"
+      ],
+      "gridCerts": "VDE-AR-N 4105, ISO 15118-20 (Germany / DACH)",
+      "requiresGateway": "Compatible HEMS / Smart Meter Gateway (iMSys)",
+      "blackStart": false,
+      "hardwarePriceDisplay": "~\u20ac4,500\u2013\u20ac5,500",
+      "hardwarePriceMinUsd": 5000,
+      "estInstalledDisplay": "\u20ac6,500\u2013\u20ac8,500 installed",
+      "compatibleVehicles": [
+        "vw-id4",
+        "vw-id7",
+        "vw-id-buzz",
+        "ford-explorer-ev-eu"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.ambibox.de/",
+      "summary": "German-engineered 11 kW CCS2 DC bidirectional wallbox specifically certified for VW MEB (ID.4 / ID.7 / ID.Buzz) V2H solar storage under VDE-AR-N 4105.",
+      "caveat": "Primarily DACH / European market; VW MEB vehicles still enforce the 10,000 kWh lifetime discharge software cap.",
+      "sources": [
+        {
+          "label": "ambibox Official",
+          "url": "https://www.ambibox.de/"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/ambibox-11kw-dc/"
+    },
+    {
+      "slug": "indra-bidi-v2g",
+      "code": "CHG-IND-V2G",
+      "name": "Indra Bidirectional V2H / V2G Charger",
+      "maker": "Indra Renewable Technologies",
+      "stage": "shipping",
+      "architecture": "DC",
+      "connector": "CHAdeMO / CCS2 (UK Pilots)",
+      "maxDischargeKw": 7.4,
+      "maxChargeKw": 7.4,
+      "regions": [
+        "UK"
+      ],
+      "gridCerts": "ENA G99 (UK Grid Export)",
+      "requiresGateway": "UK Smart Meter (SMETS2) + Octopus Power Pack / OVO V2G Tariff",
+      "blackStart": false,
+      "hardwarePriceDisplay": "Bundled / ~\u00a33,500\u2013\u00a35,000",
+      "hardwarePriceMinUsd": 4500,
+      "estInstalledDisplay": "Often subsidized under UK V2G tariff bundles",
+      "compatibleVehicles": [
+        "nissan-leaf",
+        "byd-atto-3"
+      ],
+      "lastVerified": "2026-12-14",
+      "officialUrl": "https://www.indra.co.uk/",
+      "summary": "UK bidirectional specialist powering hundreds of real-world residential V2G export homes through Octopus Power Pack and OVO Energy.",
+      "caveat": "Single-phase 7.4 kW UK residential focus; grid-tied arbitrage rather than whole-home blackout islanding.",
+      "sources": [
+        {
+          "label": "Indra UK Official",
+          "url": "https://www.indra.co.uk/"
+        }
+      ],
+      "profileUrl": "https://v2hdb.com/charger/indra-bidi-v2g/"
+    }
+  ],
+  "regions": [
+    {
+      "code": "US",
+      "name": "United States & Canada",
+      "voltage": "120 / 240V Split-Phase (60 Hz)",
+      "gridStandard": "UL 1741 SA/SB \u00b7 IEEE 1547 \u00b7 NEC 702 / 705",
+      "profileUrl": "https://v2hdb.com/regions/united-states/"
+    },
+    {
+      "code": "EU",
+      "name": "Germany & European Union",
+      "voltage": "230 / 400V Three-Phase (50 Hz)",
+      "gridStandard": "VDE-AR-N 4105 \u00b7 \u00a714a EnWG \u00b7 ISO 15118-20",
+      "profileUrl": "https://v2hdb.com/regions/germany-eu/"
+    },
+    {
+      "code": "UK",
+      "name": "United Kingdom",
+      "voltage": "230V Single-Phase (50 Hz)",
+      "gridStandard": "ENA G99 \u00b7 SMETS2 Smart Meter \u00b7 BS 7671",
+      "profileUrl": "https://v2hdb.com/regions/united-kingdom/"
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "voltage": "230V Single-Phase / 400V Three-Phase (50 Hz)",
+      "gridStandard": "AS/NZS 4777.2 \u00b7 Clean Energy Council (CEC) Listing",
+      "profileUrl": "https://v2hdb.com/regions/australia/"
+    }
+  ]
+}
